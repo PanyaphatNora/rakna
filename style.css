@@ -1,0 +1,167 @@
+/* ตั้งค่าพื้นฐานและฟอนต์ */
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #FFF8E1; /* สีครีมอ่อนๆ */
+    color: #5D4037;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 20px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px dashed #FFCC80;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #D81B60; /* สีชมพูเข้ม */
+    font-weight: 600;
+}
+
+h2 {
+    color: #8D6E63; /* สีน้ำตาล */
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+/* สไตล์ของไทม์ไลน์ */
+#timeline .timeline-item {
+    background-color: #FFF3E0;
+    border-left: 5px solid #FFAB40;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 0 8px 8px 0;
+}
+
+.timeline-item .timeline-date {
+    font-weight: 600;
+    color: #E65100;
+    margin-bottom: 10px;
+}
+
+.timeline-item img {
+    max-width: 30%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* สไตล์ของกล่องคำอวยพร */
+.wish-box {
+    background-color: #FCE4EC;
+    border: 2px dotted #EC407A;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+/* สไตล์ของจดหมายรัก */
+#letter {
+    text-align: center;
+}
+
+#open-letter-btn {
+    background-color: #EC407A;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-family: 'Kanit', sans-serif;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+#open-letter-btn:hover {
+    background-color: #D81B60;
+}
+
+#letter-content {
+    background-color: #FFF9C4;
+    margin-top: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    border: 1px solid #FBC02D;
+    animation: fadeIn 1s;
+}
+
+#letter-content.hidden {
+    display: none;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* แอนิเมชันเปิดจดหมาย */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* --- ส่วนที่เพิ่มเข้ามาสำหรับ Feedback --- */
+#feedback {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px dashed #FFCC80;
+    text-align: center;
+}
+
+#feedback-form textarea {
+    width: 95%;
+    padding: 15px;
+    font-family: 'Kanit', sans-serif;
+    font-size: 1em;
+    border: 2px solid #FFCC80;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    resize: vertical; /* อนุญาตให้ปรับขนาดแค่แนวตั้ง */
+}
+
+#feedback-form button {
+    background-color: #4CAF50; /* สีเขียว */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-family: 'Kanit', sans-serif;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#feedback-form button:hover {
+    background-color: #43A047;
+}
+
+#thank-you-message {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #E8F5E9; /* สีเขียวอ่อน */
+    border: 1px solid #A5D6A7;
+    border-radius: 10px;
+    color: #2E7D32;
+    animation: fadeIn 1s;
+}
